@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mes tâches — Tâche-Ci</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">Tâche-Ci</a>
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">Accueil</a>
+          <a href="taches.html" class="nav-link active">Mes tâches</a>
+          <a href="apropos.html" class="nav-link">À propos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="tasks-container">
+      <section class="tasks-card">
+        <h1 class="tasks-title">Tâches d'équipe</h1>
+
+        <form id="task-form" class="task-form">
+          <input
+            type="text"
+            id="task-title"
+            name="titre"
+            class="task-input"
+            placeholder="Nouvelle tâche"
+            maxlength="100"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="btn-add-task" class="btn btn-primary">
+            Ajouter
+          </button>
+        </form>
+
+        <p id="status-message" class="status-message hidden"></p>
+
+        <div class="tasks-toolbar">
+          <p id="task-counter" class="task-counter"></p>
+          <div class="task-filters" role="group" aria-label="Filtrer les tâches">
+            <button type="button" class="filter-btn active" data-filter="all">Toutes</button>
+            <button type="button" class="filter-btn" data-filter="todo">À faire</button>
+            <button type="button" class="filter-btn" data-filter="done">Faites</button>
+          </div>
+        </div>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-text">
+        &copy; 2026 Tâche-Ci Projet collaboratif pour apprendre git
+      </p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

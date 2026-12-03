@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tâche-Ci — Tâches d'équipe</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">Tâche-Ci</a>
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link active">Accueil</a>
+          <a href="taches.html" class="nav-link">Mes tâches</a>
+          <a href="apropos.html" class="nav-link">À propos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="home-container">
+      <section class="hero-section">
+        <h1 class="hero-title">
+          Une liste de tâches partagée, simple et sans base de données
+        </h1>
+        <p class="hero-description">
+          Cette plateforme permet à l'équipe d'ajouter, cocher, filtrer et
+          supprimer ses tâches. Elle fonctionne avec une interface légère en
+          HTML, CSS et JavaScript pur, reliée à un script PHP qui enregistre
+          les tâches dans un fichier JSON.
+        </p>
+        <div class="hero-actions">
+          <a href="taches.html" class="btn btn-primary">Accéder aux tâches</a>
+          <a href="apropos.html" class="btn btn-secondary">En savoir plus</a>
+        </div>
+      </section>
+
+      <section class="features-section">
+        <h2 class="section-title">Ce que nous faisons avec cette application</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3 class="feature-title">Ajout rapide</h3>
+            <p class="feature-text">
+              Saisissez le titre d'une tâche, validez, et elle apparaît
+              aussitôt dans la liste partagée par toute l'équipe.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3 class="feature-title">Suivi de l'avancement</h3>
+            <p class="feature-text">
+              Cochez les tâches terminées, filtrez celles à faire ou déjà
+              faites, et suivez le compteur en temps réel.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3 class="feature-title">Stockage léger en JSON</h3>
+            <p class="feature-text">
+              Chaque tâche est conservée côté serveur via PHP dans un fichier
+              JSON, sans installation de base de données.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-text">
+        &copy; 2026 Tâche-Ci Projet collaboratif pour apprendre git
+      </p>
+    </footer>
+  </body>
+</html>

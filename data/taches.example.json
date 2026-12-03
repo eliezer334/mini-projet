@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tache_1700000000_a1b2c3",
+    "titre": "Créer les pages HTML du projet",
+    "fait": true,
+    "creeLe": "2026-12-03 09:00"
+  },
+  {
+    "id": "tache_1700000100_d4e5f6",
+    "titre": "Relier le JavaScript à l'API PHP",
+    "fait": false,
+    "creeLe": "2026-12-03 09:05"
+  }
+]
