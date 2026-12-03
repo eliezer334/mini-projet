@@ -27,10 +27,7 @@ L'application se compose de trois pages principales :
 
 # Membres de l'équipe :
 
-- **Gohourou Nanondre Arthur Othniel** : Lead-Dev (Chargé de définir les pages HTML et la structure du projet)
-- **Kacou Jean Ferez** : Dev A (Gestion du projet niveau JavaScript)
-- **Kouame Toussaint Ivan** : Dev B (Gestion du projet niveau CSS Design)
-- **Kacou Konin Prince Alexandre** : Dev C (Gestion du projet niveau PHP)
+- **kouame kouakou jean eliezer** : Lead dev uniquement seul pour tout le projet
 
 # Contrat entre le JavaScript et l'API
 
